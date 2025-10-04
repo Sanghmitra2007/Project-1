@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MovieHub</h1>
+        <nav>
+             <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <section class="filters">
+        <select id="genreFilter">
+            <option value="all">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+            <option value="Anime">Anime</option>
+        </select>
+
+        <select id="sortRating">
+            <option value="none">Sort by Rating</option>
+            <option value="asc">Low to High</option>
+            <option value="desc">High to Low</option>
+        </select>
+    </section>
+
+    <section id="movies" class="movie-grid"></section>
+
+    <div class="pagination">
+        <button id="prevPage">Prev</button>
+        <span id="pageNumber">1</span>
+        <button id="nextPage">Next</button>
+    </div>
+
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <h2 id="modalTitle"></h2>
+            <p id="modalGenre"></p>
+            <p id="modalRating"></p>
+            <p id="modalDesc"></p>
+            <button id="watchlistBtn">Add to Watchlist</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
